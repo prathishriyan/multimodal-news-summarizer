@@ -4,7 +4,7 @@ import requests
 import json
 import os
 
-API_KEY = '50d966f2e3234a119ded7b5349124ad6'  # Replace with your key
+API_KEY = ''  # Replace with your key
 ENDPOINT = 'https://newsapi.org/v2/top-headlines'
 
 PARAMS = {
